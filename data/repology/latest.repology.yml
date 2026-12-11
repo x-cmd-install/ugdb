@@ -47,6 +47,17 @@
     - devin.droddy@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: ugdb
+  visiblename: ugdb
+  version: 0.1.12
+  origversion: null
+  status: newest
+  summary: Alternative TUI for gdb
+  maintainers:
+    - devin.droddy@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: ugdb
   visiblename: ugdb
