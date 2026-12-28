@@ -69,6 +69,18 @@
     - devin.droddy@gmail.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: ugdb
+  binname: ugdb
+  visiblename: ugdb
+  version: 0.1.11
+  origversion: 0.1.11-1
+  status: outdated
+  summary: An alternative TUI for gdb
+  maintainers:
+    - ftilde@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: ugdb
